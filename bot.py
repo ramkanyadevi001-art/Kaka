@@ -23,7 +23,7 @@ warnings.simplefilter("ignore", InsecureRequestWarning)
 apihelper.READ_TIMEOUT = 120
 apihelper.CONNECT_TIMEOUT = 120
 
-BOT_TOKEN = os.environ.get("TELEGRAM_TOKEN")
+BOT_TOKEN = os.environ.get("8948482918:AAG5Rn7tpJx4-o_KbohxcIPvSir3hNBnUxE")
 if not BOT_TOKEN:
     print("❌ TELEGRAM_TOKEN not found!")
     exit(1)
